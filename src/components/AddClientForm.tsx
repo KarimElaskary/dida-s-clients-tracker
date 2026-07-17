@@ -44,8 +44,8 @@ export default function AddClientForm({ onClose }: AddClientFormProps) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-navy/80 backdrop-blur-sm overflow-y-auto">
-      <div className="bg-white/10 border border-white/20 p-8 rounded-2xl w-full max-w-3xl relative shadow-2xl my-8">
+    <div className="fixed inset-0 z-50 flex p-4 bg-navy/80 backdrop-blur-sm overflow-y-auto">
+      <div className="m-auto bg-white/10 border border-white/20 p-6 md:p-8 rounded-2xl w-full max-w-3xl relative shadow-2xl">
         <button
           onClick={onClose}
           className="absolute top-4 right-4 text-gray-400 hover:text-white transition-colors"
